@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fira Sans', sans-serif;
+    text-transform: capitalize;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: .2s linear;
+}
+
+audio {
+    display: none;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: auto;
+    width: 100%;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.header .logo img {
+    width: 130px;
+    height: auto;
+}
+
+.header .navbar {
+    display: flex;
+}
+
+.header .navbar a {
+    margin: 0 3rem;
+    color: black;
+    font-size: 15px;
+    padding-bottom: 2px;
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+
+.header .navbar a:hover {
+    border-bottom: 3px solid gainsboro;
+    color: rgba(131, 129, 129, 0.519);
+}
+
+/* Hamburger button */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background: black;
+    margin: 4px 0;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+main .bts-op img.pict-bts {
+    width: 100%;
+    padding: 100px;
+}
+
+.bg-cont {
+    margin: 100px 25px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .3);
+}
+
+.section-bts {
+    display: flex;
+    align-items: flex-start;
+    padding: 10px 150px;
+    gap: 10px; 
+    margin-top: -50px;
+}
+
+.judul-bts {
+    flex: 2; 
+    max-width: 300px;
+    padding: 10px;
+    text-align: left; 
+    font-size: 50px;
+    font-weight: bolder;
+    color: rgb(16, 43, 71);
+    text-shadow: 2px 2px 3px rgb(189, 201, 245);
+}
+
+.artikel-bts {
+    flex: 2; 
+    background-color: #ffffff; 
+    padding: 20px;
+    text-align: left; 
+    color: rgb(29, 74, 120);
+}
+
+/* Members grid */
+.content-bts {
+    margin-bottom: 2rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+}
+
+.pict-box {
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .5);
+    margin: 0.5rem;
+    max-width: 350px;
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;    
+    transition: transform 0.3s ease;
+}
+
+.pict-box:hover {
+    transform: scale(1.1);
+}
+
+.pict-box img {
+    max-width: 100%;
+    height: auto;
+    border: 5px;
+}
+
+.pict-box .pict-capt {
+    font-size: 16px;
+    margin: 0.5rem 0;
+    color: rgb(35, 74, 116);
+    font-weight: 500;
+}
+
+.bg-cont .judul-memb {
+    font-size: 25px;
+    margin-bottom: 1rem;
+    width: 100%;
+    text-align: center;
+    color: rgb(25, 54, 86);
+}
+
+.footbar .foot-cont {
+    margin: 100px 0px 0px;
+    background-color: black;
+    padding: 30px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    color: white;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .section-bts {
+        flex-direction: column;
+        padding: 10px 50px;
+        text-align: center;
+    }
+
+    .judul-bts {
+        max-width: none;
+        text-align: center;
+    }
+
+    .artikel-bts {
+        margin-top: 20px;
+    }
+
+    .content-bts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .header .navbar {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.95);
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0;
+    }
+
+    .header .navbar a {
+        margin: 1rem 0;
+        display: block;
+    }
+
+    .header .navbar.active {
+        display: flex;
+    }
+
+    .section-bts {
+        padding: 10px 20px;
+    }
+
+    .content-bts {
+        grid-template-columns: 1fr;
+    }
+}

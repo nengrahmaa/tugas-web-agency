@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fira Sans', sans-serif;
+    text-transform: capitalize;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: .2 linear;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: auto;
+    width: 100%;
+    padding: 10px;
+    background:rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.header .logo img{
+    width:130px;
+    height: auto;
+}
+
+.header .navbar a{
+    margin: 0 3rem;
+    color: black;
+    font-size: 15px;
+    padding-bottom: 2px;
+    text-transform: uppercase;
+    text-transform: lowercase;
+    font-weight: bolder;
+}
+button{
+    cursor: pointer;
+    
+}
+
+.header .navbar a.focus-bar{
+    margin: 0 3rem;
+    font-size: 15px;
+    padding-bottom: 2px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    border-bottom: 3px solid gainsboro;
+    color: rgba(45, 43, 43, 0.519);
+    text-shadow: 1px 1px 2px rgb(168, 159, 159);
+
+}
+
+
+.header .navbar a:hover{
+    border-bottom: 3px solid gainsboro;
+    color: rgba(131, 129, 129, 0.519);
+}
+
+body{
+    background-color: white;
+}
+
+main .gedung-bighit img.pict-gedung{
+    width: 100%;
+    padding: 100px;
+
+}
+.info-content .judul-1:hover{
+    transform: scale(1.1);
+}
+
+.info-content .judul-1 {
+    text-align: center;
+    font-size: 35px;
+    transition: transform 0.3s;
+}
+
+.info-content .judul-2{
+    text-align: center;
+    font-size: 28px;
+    line-height: 2.0;
+}
+
+.pict-home .pict{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    margin: 30px auto;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+.pict-home .pict a{
+    display: block;
+}
+.pict-home .pict img{
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+    transition: 0.5s;
+    z-index: 1;
+}
+.pict-home .pict img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(5, 99, 250, 0.3);
+}
+.pict-home .pict img::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.pict-home .pict .ket-pict-home{
+    display: none; 
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: 24px;
+    color: white;
+    padding: 25px;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.pict-home .pict:hover .ket-pict-home{
+    display: block;
+}
+.footbar .foot-cont{
+    margin: 100px 0px 0px;
+    background-color: black;
+    padding: 30px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    color: white;
+    text-align: center;
+
+}
+
+.about-bighitm .pict-about img{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin: 60px auto;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.bighit-m {
+    text-align: center;
+    position: relative;
+    margin-top: 150px;
+}
+
+.judul-about {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px;
+    z-index: 10;
+    font-size: 70px;
+    color: aliceblue;
+    text-shadow: 2px 2px 3px grey;
+}
+
+.pict-about {
+    position: relative;
+}
+
+.artikel-bighit {
+    margin-top: -50px; 
+    padding: 20px 250px;
+    background-color: white;
+    position: relative;
+    z-index: 5;
+}
+
+
+/* ============================= */
+/*  ABOUT PAGE STYLE             */
+/* ============================= */
+.about-section {
+    margin-top: 150px;
+    text-align: center;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-content img.about-logo {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.about-content article {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    color: #333;
+}
+
+/* ============================= */
+/*  NEWS PAGE STYLE              */
+/* ============================= */
+.news-section {
+    margin-top: 150px;
+    padding: 20px;
+}
+
+.judul-news {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.news-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.news-item {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+}
+
+.news-item img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.news-text {
+    flex: 1;
+}
+
+.news-text h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.news-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* ============================= */
+/*  CONTACT PAGE STYLE           */
+/* ============================= */
+.contact-section {
+    margin-top: 150px;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 700px;
+    margin: auto;
+    background: #f8f8f8;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.contact-container p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.contact-form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: none;
+}
+
+.contact-form button {
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+}
+
+.contact-form button:hover {
+    background-color: #333;
+    cursor: pointer;
+}
+
+/* ===== Hamburger Menu Default Hidden on Desktop ===== */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== Tablet & Mobile Styles ===== */
+@media (max-width: 992px) {
+    .menu-toggle {
+        display: block;
+        color: black;
+        margin-right: 15px;
+    }
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .navbar a {
+        margin: 10px 0;
+        display: block;
+    }
+
+    /* Show menu when active */
+    .navbar.active {
+        display: flex;
+    }
+}

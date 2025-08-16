@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fira Sans', sans-serif;
+    text-transform: capitalize;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: .2 linear;
+}
+audio {
+    display: none;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: auto;
+    width: 100%;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.header .logo img {
+    width: 130px;
+    height: auto;
+}
+
+.header .navbar a {
+    margin: 0 3rem;
+    color: black;
+    font-size: 15px;
+    padding-bottom: 2px;
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+
+.header .navbar a:hover {
+    border-bottom: 3px solid gainsboro;
+    color: rgba(131, 129, 129, 0.519);
+}
+
+/* ==== Hamburger Menu Button ==== */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+main .txt-op img.pict-txt {
+    width: 100%;
+    padding: 100px;
+    position: relative;
+}
+
+.bg-cont {
+    margin: 100px 25px;
+    padding: 25px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .3);
+}
+
+.section-txt {
+    padding: 10px 150px;
+    gap: 10px;
+    margin-top: -50px;
+}
+
+.judul-txt {
+    font-weight: bolder;
+    position: absolute;
+    left: 30%;
+    bottom: -64%;
+    transform: translateX(-50%);
+    padding: 10px;
+    z-index: 10;
+    font-size: 50px;
+    color: rgb(127, 127, 116);
+    text-shadow: 2px 2px 3px grey;
+}
+
+.artikel-txt {
+    padding: 20px;
+    text-align: left;
+    margin-left: 52%;
+    margin-top: -40px;
+    line-height: 1.5;
+    color: rgb(127, 127, 116);
+}
+
+body {
+    background-color: white;
+}
+
+/* -------------------batas----------------------- */
+
+.content-txt {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.pict-box {
+    background-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .5);
+    margin: 0.5rem;
+    max-width: 250px;
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.pict-box:hover {
+    transform: scale(1.1);
+}
+
+.pict-box img {
+    max-width: 100%;
+    height: auto;
+    border: 5px;
+}
+
+.pict-box .pict-capt {
+    font-size: 16px;
+    margin: 0.5rem 0;
+    color: rgb(127, 127, 116);
+    font-weight: 500;
+}
+
+.bg-cont .judul-memb {
+    font-size: 25px;
+    margin-bottom: 1rem;
+    width: 100%;
+    text-align: center;
+    color: rgb(52, 52, 47);
+}
+
+.footbar .foot-cont {
+    margin: 100px 0px 0px;
+    background-color: black;
+    padding: 30px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    color: white;
+    text-align: center;
+}
+
+/* ============================= */
+/*  RESPONSIVE                   */
+/* ============================= */
+
+/* ===== Mobile (≤ 576px) ===== */
+@media (max-width: 576px) {
+    .menu-toggle {
+        display: block;
+        margin-right: 10px;
+    }
+    .navbar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 10px 0;
+        text-align: center;
+    }
+    .navbar a {
+        margin: 10px 0;
+    }
+    .navbar.active {
+        display: flex;
+    }
+    .judul-txt {
+        font-size: 30px;
+        position: static;
+        transform: none;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .artikel-txt {
+        margin: 0;
+        padding: 15px;
+    }
+    .section-txt {
+        padding: 10px;
+    }
+}
+
+/* ===== Tablet (577px – 992px) ===== */
+@media (min-width: 577px) and (max-width: 992px) {
+    .menu-toggle {
+        display: block;
+        margin-right: 15px;
+    }
+    .navbar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 10px 0;
+        text-align: center;
+    }
+    .navbar a {
+        margin: 10px 0;
+    }
+    .navbar.active {
+        display: flex;
+    }
+    .section-txt {
+        padding: 20px 40px;
+    }
+    .judul-txt {
+        font-size: 40px;
+        position: static;
+        transform: none;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .artikel-txt {
+        margin: 0;
+        padding: 20px;
+    }
+}
+
+/* ===== Desktop (≥ 993px) ===== */
+@media (min-width: 993px) {
+    .navbar {
+        display: flex !important;
+    }
+}
